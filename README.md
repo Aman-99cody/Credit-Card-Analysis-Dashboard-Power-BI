@@ -63,11 +63,6 @@ Performed essential processing such as:
 
 ### 4. Data Modeling
 
-* Implemented a Star Schema:
-
-  * Fact table → `transactions`
-  * Dimension table → `customers`
-* Created relationships using `Customer_ID` as the key.
 * Added DAX measures for metrics like:
 
   * Total Revenue
@@ -99,8 +94,6 @@ Focuses on financial/transaction trends:
 * Category-wise spending patterns
 * High-value customer identification
 * Transaction type insights (online, POS, etc.)
-
-(Your final dashboards are provided in the uploaded PDFs.)
 
 ---
 
@@ -143,6 +136,11 @@ Valuable Insights are :-
 
 * Top revenue-generating customer categories
 * Spending patterns based on occupation & age
+* It is observed that as number of transanctions increases per Quarter, the total Quarterly revenue doesnot increase much which shows transactions amount must be smaller    towards the end of the year.
+* Customers are finding swipe mode of payment easier which generates most of the year's revenue.
+* CA,TX and NY seems to contribute more in revenue hence , more offers and deals on credit card could be introduced to sustain the customer base.
+* States with lesser share in revenue needs more retrospection of policies.
+* Customers with No car,house and personal loan are more in numbers so, generating new policies, loan schemes could be introduced to generate more interests amongst users to buy Car, Home etc which will lead to more revenue generated. 
 * Total Revenue Generated based on different categories
 * Total Revenue Generated based on different customer statistics
 * Monthly and yearly transaction trends
@@ -153,5 +151,6 @@ Valuable Insights are :-
 ## 🏁 Conclusion
 
 This project demonstrates end-to-end BI development using SQL + Power BI.
-It showcases data modeling, dashboard design, DAX calculations, and analytical storytelling—ideal for data roles like Analyst, BI Developer, or Data Engineer.
+It showcases data modeling, dashboard design, DAX calculations, and analytical storytelling—ideal for Analysts to express insights which can benifit the company to know it's customers better, retrospect the credit card policies based on various factors and introduce changes to enhance business growth.
+
 
